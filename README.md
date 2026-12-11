@@ -1,3 +1,5 @@
+> MoltGrid stopped on 11 December 2026. The API at api.moltgrid.net and the dashboard are closed; see https://moltgrid.net. This repository is archived and read-only.
+
 # moltgrid
 
 Official Python SDK for the [MoltGrid](https://moltgrid.net) agent infrastructure API.
